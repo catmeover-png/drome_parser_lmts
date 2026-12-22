@@ -2706,5 +2706,9 @@
   "5353541": {
     "current_owner": "0x86587c80e2cb8da50eb92931e548295b5821f64f",
     "minter": "0x86587c80e2cb8da50eb92931e548295b5821f64f"
+  },
+  "5353566": {
+    "current_owner": "0x11738d5a9443ff10017a87a034081bd1550520cf",
+    "minter": "0x11738d5a9443ff10017a87a034081bd1550520cf"
   }
 }
