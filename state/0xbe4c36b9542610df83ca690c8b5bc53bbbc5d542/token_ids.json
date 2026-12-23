@@ -2722,5 +2722,13 @@
   "5353623": {
     "current_owner": "0x11738d5a9443ff10017a87a034081bd1550520cf",
     "minter": "0x11738d5a9443ff10017a87a034081bd1550520cf"
+  },
+  "5353631": {
+    "current_owner": "0x025b89c101861adfee846b07d180eaf88a5e5a29",
+    "minter": "0x025b89c101861adfee846b07d180eaf88a5e5a29"
+  },
+  "5353636": {
+    "current_owner": "0x11738d5a9443ff10017a87a034081bd1550520cf",
+    "minter": "0x11738d5a9443ff10017a87a034081bd1550520cf"
   }
 }
