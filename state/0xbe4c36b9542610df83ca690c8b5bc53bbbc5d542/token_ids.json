@@ -2742,5 +2742,9 @@
   "5353790": {
     "current_owner": "0xa5e92c0e1b351be30e9d20b706c1fff721b70b53",
     "minter": "0xa5e92c0e1b351be30e9d20b706c1fff721b70b53"
+  },
+  "5353811": {
+    "current_owner": "0x0b6c9f3c7015a2243c23bd038ad4f4b323e54a3a",
+    "minter": "0x0b6c9f3c7015a2243c23bd038ad4f4b323e54a3a"
   }
 }
